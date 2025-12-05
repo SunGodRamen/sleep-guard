@@ -1,0 +1,30 @@
+# --- Android / Gradle ---
+*.iml
+.gradle/
+local.properties
+/.idea/
+/build/
+/app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Android Studio
+/.idea/workspace.xml
+/.idea/tasks.xml
+/.idea/gradle.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+
+# Keystores (if you ever add one)
+*.jks
+*.keystore
+
+# --- Node / Termux / Laptop services ---
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# macOS / Windows noise
+.DS_Store
+Thumbs.db
